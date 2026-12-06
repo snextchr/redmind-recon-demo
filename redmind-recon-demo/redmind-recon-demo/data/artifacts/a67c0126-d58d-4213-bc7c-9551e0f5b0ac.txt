@@ -1,0 +1,1 @@
+{"scripts": ["ftp-syst"], "installed_source_sha256": {"ftp-syst": "5d1c5bc619a15e99cca88113d7fb3fe7021b27d1b978132407109268f0129201"}, "ports": [2121], "smb_udp_name_lookup_disabled": false}

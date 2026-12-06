@@ -37,5 +37,5 @@ Live demo available on request.
 
 ## Team
 
-Yasser Alqarni · Nawaf Najdi · Faris Al-Enezi · Azam Balobaid · Esam Al-Sulaih · Adel Al-Harbi
+Yasser Alqarni · Nawaf Najdi · Faris Al-Enezi · Azam Balobaid · Adel Al-Harbi
 Cybersecurity and Digital Forensics · Imam Abdulrahman Bin Faisal University

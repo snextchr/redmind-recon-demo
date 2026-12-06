@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Fri Dec  4 17:52:19 2026 as: /usr/lib/nmap/nmap -&#45;privileged -sT -Pn -n -T3 -&#45;max-retries 1 -p 25 -&#45;script-timeout 20s -oX - -&#45;script-args http.host=172.17.0.2,http.max-body-size=1048576,http.max-cache-size=2097152 -&#45;script +/tmp/redmind_nse_hmvi9hk8/smtp-commands.nse 172.17.0.2 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -sT -Pn -n -T3 -&#45;max-retries 1 -p 25 -&#45;script-timeout 20s -oX - -&#45;script-args http.host=172.17.0.2,http.max-body-size=1048576,http.max-cache-size=2097152 -&#45;script +/tmp/redmind_nse_hmvi9hk8/smtp-commands.nse 172.17.0.2" start="1796395939" startstr="Fri Dec  4 17:52:19 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="1" services="25"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796395939" endtime="1796395939"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="172.17.0.2" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="25"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="smtp" method="table" conf="3"/><script id="smtp-commands" output="metasploitable.localdomain, PIPELINING, SIZE 10240000, VRFY, ETRN, STARTTLS, ENHANCEDSTATUSCODES, 8BITMIME, DSN"/></port>
+</ports>
+<times srtt="7" rttvar="5000" to="100000"/>
+</host>
+<runstats><finished time="1796395939" timestr="Fri Dec  4 17:52:19 2026" summary="Nmap done at Fri Dec  4 17:52:19 2026; 1 IP address (1 host up) scanned in 0.17 seconds" elapsed="0.17" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,1 @@
+{"scripts": ["smtp-commands"], "installed_source_sha256": {"smtp-commands": "9afe6141906ef749be9a35b15aaae997ff1919c4a336b5e3f6e7548627094018"}, "ports": [25], "smb_udp_name_lookup_disabled": false}

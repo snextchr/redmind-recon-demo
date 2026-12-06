@@ -1,1 +1,0 @@
-{"tool_run_id": "3295dede-3864-4f35-a538-bd09b22e1feb", "tool_name": "rpcclient_enum", "status": "SUCCESS", "duration_seconds": 0.054, "error_message": null, "rendered": "", "artifacts": [], "command": "rpcclient -U \"\" -N 172.17.0.2 -c \"enumdomgroups\""}

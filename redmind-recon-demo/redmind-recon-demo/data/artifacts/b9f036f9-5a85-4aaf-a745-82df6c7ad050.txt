@@ -1,1 +1,0 @@
-{"scripts": ["mysql-info"], "installed_source_sha256": {"mysql-info": "e927da976d59a6dd7fa9ae9747bd740a8e314eba03a800979cf41d3b874c42a9"}, "ports": [3306], "smb_udp_name_lookup_disabled": false}

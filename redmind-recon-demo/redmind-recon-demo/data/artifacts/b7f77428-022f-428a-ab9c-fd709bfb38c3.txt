@@ -1,1 +1,0 @@
-{"scripts": ["ssh-hostkey"], "installed_source_sha256": {"ssh-hostkey": "94ab6acfe258d00c071dd56fd3fb5fefe779b351034a517edd92aea0e9e80788"}, "ports": [22], "smb_udp_name_lookup_disabled": false}

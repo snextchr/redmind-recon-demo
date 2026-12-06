@@ -1,1 +1,0 @@
-{"scripts": ["rpcinfo"], "installed_source_sha256": {"rpcinfo": "a6c8189c98194a28cba5148f4aa3306b2b68d3bad67454530aedcaa2e0b546ee"}, "ports": [111], "smb_udp_name_lookup_disabled": false}

@@ -1,4 +1,0 @@
-	BD2B8A9DB3B4   Wk Sv PrQ Unx NT SNT bd2b8a9db3b4 server (Samba 3.0.20-Debian)
-	platform_id     :	500
-	os version      :	4.9
-	server type     :	0x9a03

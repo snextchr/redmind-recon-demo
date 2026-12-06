@@ -1,6 +1,6 @@
 # RedMind Recon · Demo
 
-**اختبار اختراق لا يكسر ما يختبره** · A pentest that doesn't break what it tests.
+**اختبار اختراق لا يعطّل ما يختبره** · A pentest that doesn't break what it tests.
 
 RedMind Recon is agent A1 of RedMind, a multi-agent AI system for internal penetration testing. It runs reconnaissance and enumeration against one authorized host inside an isolated lab. Before any tool runs, it checks the written authorization, the scope and the safety of the step. The AI only proposes one approved step at a time; the server builds and runs the command, stores every result as SHA-256 evidence and writes a PDF report.
 
@@ -37,5 +37,5 @@ Live demo available on request.
 
 ## Team
 
-Yasser Alqarni · Nawaf Najdi · Faris Al-Enezi · Azam Balobaid · Adel Al-Harbi
+Yasser Alqarni · Nawaf Najdi · Faris Al-Enezi · Azam Balobaid · Esam Al-Sulaih · Adel Al-Harbi
 Cybersecurity and Digital Forensics · Imam Abdulrahman Bin Faisal University
